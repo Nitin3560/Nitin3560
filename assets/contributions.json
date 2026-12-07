@@ -1,8 +1,8 @@
 {
   "username": "Nitin3560",
-  "fetched_at": "2026-12-06T14:08:18Z",
-  "total": 2190,
-  "current_streak": 3,
+  "fetched_at": "2026-12-07T16:36:00Z",
+  "total": 2157,
+  "current_streak": 4,
   "longest_streak": 88,
   "busiest_weekday": "Monday",
   "top_day": {
@@ -326,8 +326,8 @@
     },
     {
       "date": "2026-12-06",
-      "count": 0,
-      "level": 0,
+      "count": 1,
+      "level": 1,
       "weekday": "Sunday"
     },
     {
@@ -640,6 +640,12 @@
       "date": "2026-11-30",
       "count": 1,
       "level": 1,
+      "weekday": "Monday"
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0,
+      "level": 0,
       "weekday": "Monday"
     },
     {
